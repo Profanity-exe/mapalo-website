@@ -20,10 +20,11 @@
 
     <!-- NAV: links to the other pages -->
     <nav aria-label="Main">
-        <a href="index.html#About">About</a>
+        <a href="about.html">About</a>
         <a href="quests.html">Quest Board</a>
         <a href="request.html">Request a Hunt</a>
         <a href="index.html#Hunter">Become a Hunter</a>
+        <a href="contact.html">Contact</a>
     </nav>
 
     <main>
@@ -54,6 +55,10 @@
                     <option>High: people are in danger now</option>
                 </select>
 
+                <!-- textarea is a bigger box for several lines of text, like the description on every quest -->
+                <label for="details">Describe the problem</label>
+                <textarea class="field" id="details" name="details" rows="5" placeholder="What is the monster doing? Who or what is in danger? Any landmarks nearby?"></textarea>
+
                 <label for="contactname">Your name</label>
                 <input type="text" class="field" id="contactname" name="contactname">
 
@@ -71,4 +76,3 @@
     </footer>
 </body>
 </html>
-    

@@ -199,6 +199,12 @@ label {
     color: #2B2B2B;
 }
 
+/* The description box: same look as the other boxes, with the site font, and it can only be stretched taller */
+textarea.field {
+    font-family: Lato, Helvetica, sans-serif;
+    resize: vertical;
+}
+
 form .btn {
     margin-top: 16px;
     font-size: 16px;
@@ -235,6 +241,16 @@ footer a:hover {
     color: #B07A2A;
 }
 
+/* Links inside the page content (like the email on the Contact page). Buttons keep their own colors from .btn */
+main a {
+    color: #A63D2F;
+    font-weight: bold;
+}
+
+main a:hover {
+    color: #2F4F3A;
+}
+
 /* Difficulty star line on the quest cards */
 .difficulty {
     color: #B07A2A;
@@ -242,18 +258,21 @@ footer a:hover {
 }
 
 /* ABOUT LIST: square bullets and a bronze left border to match the paragraphs */
-#About ul {
+#About ul,
+.guild-list { /* .guild-list = the same list look on the About and Contact pages */
     list-style-type: square;
     border-left: 4px solid #B07A2A;
     padding: 10px 14px 10px 36px;
     margin: 0;
 }
 
-#About li {
+#About li,
+.guild-list li {
     margin-bottom: 8px;
 }
 
-#About strong {
+#About strong,
+.guild-list strong {
     color: #2F4F3A;
 }
 

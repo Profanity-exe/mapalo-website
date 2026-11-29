@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | The Hunter's Guild</title>
+    <link rel="icon" href="images/pngaaa.com-8810391.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Same stylesheet as the other pages -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER: same as the other pages, with a different tagline -->
+    <header id="top">
+        <img class="logo" src="images/pngaaa.com-8810391.png" alt="The Hunters Guild emblem" width="200" height="200">
+        <h1>The Hunter's Guild</h1>
+        <p>Visit the Guild Hall or send us a message.</p>
+        <a class="btn" href="index.html#Hunter">Join the Guild</a>
+    </header>
+
+    <!-- NAV: links to the other pages -->
+    <nav aria-label="Main">
+        <a href="about.html">About</a>
+        <a href="quests.html">Quest Board</a>
+        <a href="request.html">Request a Hunt</a>
+        <a href="index.html#Hunter">Become a Hunter</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <!-- The hours and location below are sample details: change them to the real ones -->
+        <section id="GuildHall">
+            <h2>Visit the Guild Hall</h2>
+            <ul class="guild-list">
+                <li><strong>Location:</strong> The Gathering Hub, beside the Quest Board and the Guildmarm's counter.</li>
+                <li><strong>Hours:</strong> Open daily, 7:00 AM to 9:00 PM. New quests are posted at 7:00 AM.</li>
+                <li><strong>Emergencies:</strong> Use the <a href="request.html">Request a Hunt</a> page at any hour.</li>
+                <li><strong>Email:</strong> <a href="mailto:mapalorussel@gmail.com">mapalorussel@gmail.com</a></li>
+                <li><strong>Phone:</strong> 09915900908</li>
+            </ul>
+        </section>
+
+        <section id="Message">
+            <h2>Send a Message</h2>
+            <p>Have a question for the Guild? Write to us here.</p>
+
+            <!-- The form only looks the part for now; it has no action, so it does not send anywhere yet -->
+            <form>
+                <label for="msgname">Your name</label>
+                <input type="text" class="field" id="msgname" name="msgname">
+
+                <label for="msgemail">Email</label>
+                <input type="email" class="field" id="msgemail" name="msgemail">
+
+                <label for="msgtext">Message</label>
+                <textarea class="field" id="msgtext" name="msgtext" rows="5"></textarea>
+
+                <input type="submit" class="btn" value="Send Message">
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER: contact details -->
+    <footer>
+        <p>Contact details: <a href="mailto:mapalorussel@gmail.com">mapalorussel@gmail.com</a>, 09915900908 | &copy;2026 Profanity-exe</p>
+    </footer>
+</body>
+</html>
