@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <!-- Makes the page fit phone screens -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>The Hunter's Guild</title>
+        <title>The Hunters Guild | Digital Gathering Hub</title>
 
         <!-- Browser tab icon (the Guild emblem) -->
         <link rel="icon" href="images/pngaaa.com-8810391.png">
@@ -16,22 +16,26 @@
     </head>
     <body>
         <!-- HEADER: logo, title, tagline, and Join button -->
-        <header id="top">
+        <!-- class="hero" adds the banner picture behind the header -->
+        <header id="top" class="hero">
             <img class="logo" src="images/pngaaa.com-8810391.png" alt="The Hunters Guild emblem" width="200" height="200">    
-            <h1>The Hunter's Guild</h1>        <!--HERO SECTION-->
+            <!-- hero-text wraps everything beside the logo so the title, tagline, and buttons all center in the same space -->
+            <div class="hero-text">
+                <h1>The Hunters Guild</h1>        <!--HERO SECTION-->
                 <p>Train. Request Hunts. Accept Quests. </p>
                 <!-- Jumps down to the sign-up section (id="Hunter") -->
                 <a class="btn" href="#Hunter">Join the Guild</a>
-                <!-- Quick link for clients in trouble -->
-                <a class="hero-link" href="request.html">In trouble? Request a Hunt</a>
-                
+                <!-- Quick link for clients in trouble: a second button on the same line, so the header stays the same height as the other pages -->
+                <a class="btn btn-alt" href="request.html">In trouble? Request a Hunt</a>
+            </div>
         </header>
-        <!-- NAV: Become a Hunter jumps to the sign-up section of this page; the other links open their own pages -->
-        <nav>
-            <a href="about.html">About</a>
+        <!-- NAV: every link opens its own page -->
+        <nav aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="about.html">About the Guild</a>
             <a href="quests.html">Quest Board</a>
+            <a href="hunter.html">Become a Hunter</a>
             <a href="request.html">Request a Hunt</a>
-            <a href="#Hunter">Become a Hunter</a>
             <a href="contact.html">Contact</a>
         </nav>
     <main>
@@ -40,7 +44,7 @@
 
         <section id="About">     <!--ABOUT SECTION-->
             <h2>About the Guild</h2>
-                <p>The Hunters Guild protects settlements, trains hunters, and investigates dangerous monsters</p>
+                <p>The Hunters Guild licenses, ranks, and coordinates hunters. It accepts requests from villages, merchants, and the Research Commission, then assigns qualified hunters to hunt, capture, gather, or investigate.</p>
                 <ul>
                     <li><strong>Protect</strong> - Keep villages safe from dangerous monsters</li>
                     <li><strong>Train</strong> - Help new hunters begin their journey</li>
@@ -53,17 +57,17 @@
         </section>
 
         <section id="QuestBoard">   <!--QUESTBOARD SECTION-->
-            <h2>Quests</h2>
+            <h2>Quest Board</h2>
                 <p>Your Next Quest Begins Here</p>
                 <p>Current Quests</p>
         
             <!-- Quest board layout: cards on the left, monster alerts on the right (both float) -->
             <div class="quest-layout">
                 <div class="quest-list">
-                    <!-- Quest cards: .featured gives the Capture card a red border; each card has a badge image (images/*.svg) -->
+                    <!-- Quest cards: .featured gives the Capture card a red border; each card has a badge image (images/*.svg); each title links to that quest type on the Quest Board page -->
                     <div class="card">
                         <img class="quest-icon" src="images/hunt.svg" alt="Hunt quest emblem: two crossed greatswords" width="96" height="96">
-                        <h3>Hunt</h3>
+                        <h3><a href="quests.html#hunt">Hunt</a></h3>
                             <p>Search for what monster you're looking to hunt!</p>
                             <!-- Difficulty is shown with star characters (plain text, not images) -->
                             <p class="difficulty">Difficulty: ★★★☆☆</p>
@@ -71,19 +75,26 @@
                     </div>
                     <div class="card featured">
                         <img class="quest-icon" src="images/capture.svg" alt="Capture quest emblem: a rope net" width="96" height="96">
-                        <h3>Capture</h3>
+                        <h3><a href="quests.html#capture">Capture</a></h3>
                             <p>Search a Monster you want to Capture!</p>
                             <p class="difficulty">Difficulty: ★★★★☆</p>
                             <p>Refreshes daily at 7:00 AM.</p>
                     </div>
                     <div class="card">
                         <img class="quest-icon" src="images/gather.svg" alt="Gather quest emblem: a pickaxe" width="96" height="96">
-                        <h3>Gather</h3>
+                        <h3><a href="quests.html#gather">Gather</a></h3>
                             <p>Look to accept gathering requests from various locales</p>
                             <p class="difficulty">Difficulty: ★☆☆☆☆</p>
                             <p>Always Open!</p>
-                            <p class="note">Join the hunter's guild, discover new quests, and help keep the new world safe.</p>
                     </div>
+                    <div class="card">
+                        <img class="quest-icon" src="images/investigate.svg" alt="Investigate quest emblem: a magnifying glass" width="96" height="96">
+                        <h3><a href="quests.html#investigate">Investigate</a></h3>
+                            <p>Follow tracks and report your findings to the Research Commission.</p>
+                            <p class="difficulty">Difficulty: ★★☆☆☆</p>
+                            <p>Posted by the Research Commission.</p>
+                    </div>
+                    <p class="note">Join the Hunters Guild, discover new quests, and help keep the New World safe.</p>
                 </div>
 
                 <!-- MONSTER ALERTS: left border color shows danger (green = low, bronze = moderate, red = extreme) -->
@@ -103,6 +114,14 @@
                     <p class="alert alert-moderate"><strong>&#9733;&#9733;&#9733;&#9734;&#9734; to &#9733;&#9733;&#9733;&#9733;&#9734;</strong><br>High Rank. Bring your Palico.</p>
                     <p class="alert alert-extreme"><strong>&#9733;&#9733;&#9733;&#9733;&#9733;</strong><br>Master Rank. Veterans only.</p>
                 </aside>
+
+                <!-- QUICK REQUEST: a friendly Palico and a link for clients in trouble -->
+                <aside class="side-panel panel-gap">
+                    <img class="alert-icon" src="images/palico.svg" alt="The Palico, the Guild's cat helper" width="72" height="72">
+                    <h3>Need a Hunter?</h3>
+                    <p>Tell the Guild where the trouble is and a hunter will be assigned.</p>
+                    <a class="btn" href="request.html">Request a Hunt</a>
+                </aside>
             </div>
 
             <!-- Opens the full quest list page -->
@@ -110,7 +129,7 @@
         </section>
         <section id="Hunter"> <!--SIGNUP SECTION-->
             <h2>Become a Hunter</h2>
-            <p>Begin your Journey, receive training, and earn your Guild Card.</p>
+            <p>Begin your journey, receive training, and earn your Guild Card.</p>
                 <!-- The form only looks the part for now; it has no action, so it does not send anywhere yet -->
                 <form>
                     <label for="fullname">Full name</label>
@@ -119,6 +138,9 @@
                     <input type="email" id="email" name="email">
                     <input type="submit" class="btn" value="Join">
                 </form>
+
+                <!-- Opens the full Become a Hunter page -->
+                <a class="btn quest-more" href="hunter.html">See requirements and training</a>
         </section>
     </main>
     <!-- FOOTER: contact details -->

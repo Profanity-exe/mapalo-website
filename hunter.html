@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Become a Hunter | The Hunters Guild</title>
+    <link rel="icon" href="images/pngaaa.com-8810391.png">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Same stylesheet as the other pages -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER: same as the other pages, with a different tagline -->
+    <!-- class="hero" adds the banner picture behind the header -->
+    <header id="top" class="hero">
+        <img class="logo" src="images/pngaaa.com-8810391.png" alt="The Hunters Guild emblem" width="200" height="200">
+        <h1>The Hunters Guild</h1>
+        <p>Begin your journey and earn your first Guild Card.</p>
+        <!-- Jumps down to the registration form on this page -->
+        <a class="btn" href="#Register">Join the Guild</a>
+    </header>
+
+    <!-- NAV: the menu from the proposal, in the same order. Home first -->
+    <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About the Guild</a>
+        <a href="quests.html">Quest Board</a>
+        <a href="hunter.html">Become a Hunter</a>
+        <a href="request.html">Request a Hunt</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <!-- ol = ordered list: the steps happen in this order. .guild-list gives it the same look as the other lists -->
+        <section id="Steps">
+            <h2>How to Join</h2>
+            <p>Rookie hunters often ask: how do I get my first Guild Card? It takes five steps.</p>
+            <ol class="guild-list">
+                <li><strong>Check the requirements</strong> below.</li>
+                <li><strong>Fill in the registration form</strong> at the bottom of this page.</li>
+                <li><strong>Collect your Guild Card</strong> at the Gathering Hub. It records your Hunter Rank.</li>
+                <li><strong>Meet your Palico partner</strong> and start rookie training.</li>
+                <li><strong>Accept your first quest</strong> from the <a href="quests.html">Quest Board</a>.</li>
+            </ol>
+        </section>
+
+        <!-- The requirements are sample rules: change them to match the Guild's real ones -->
+        <section id="Requirements">
+            <h2>Requirements</h2>
+            <ul class="guild-list">
+                <li><strong>Age:</strong> You must be at least 16 years old.</li>
+                <li><strong>Safety:</strong> You agree to follow the Guild's safety rules on every quest.</li>
+                <li><strong>Training:</strong> You complete the basic rookie training before taking a quest.</li>
+                <li><strong>Contact:</strong> You give a name and an email so the Guild can reach you.</li>
+            </ul>
+        </section>
+
+        <section id="Training">
+            <h2>Training</h2>
+            <p>Every new hunter starts in Low Rank with rookie training and mentorship. A Palico partner is assigned to each new hunter and fights beside you on your first quests.</p>
+            <p>As you complete quests, your Guild Card records your progress from Low Rank through High Rank to the legendary Master Rank.</p>
+        </section>
+
+        <section id="Register">
+            <h2>Register</h2>
+            <p>Fill in the form and the Guild will prepare your Guild Card.</p>
+
+            <!-- The form only looks the part for now; it has no action, so it does not send anywhere yet -->
+            <form>
+                <label for="hfullname">Full name</label>
+                <input type="text" class="field" id="hfullname" name="hfullname">
+
+                <label for="hhuntername">Hunter name (shown on your Guild Card)</label>
+                <input type="text" class="field" id="hhuntername" name="hhuntername">
+
+                <label for="hemail">Email</label>
+                <input type="email" class="field" id="hemail" name="hemail">
+
+                <label for="hreason">Why do you want to join?</label>
+                <textarea class="field" id="hreason" name="hreason" rows="5"></textarea>
+
+                <input type="submit" class="btn" value="Join the Guild">
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER: contact details -->
+    <footer>
+        <p>Contact details: <a href="mailto:mapalorussel@gmail.com">mapalorussel@gmail.com</a>, 09915900908 | &copy;2026 Profanity-exe</p>
+    </footer>
+</body>
+</html>

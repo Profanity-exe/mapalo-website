@@ -126,7 +126,8 @@ section {
 }
 
 /* Red marker beside the quest card titles */
-#QuestBoard h3 {
+#QuestBoard h3,
+.quest-type h3 { /* .quest-type = the Hunt, Capture, Gather, and Investigate sections on the Quest Board page */
     border-left: 4px solid #A63D2F;
     padding: 10px 14px;
     margin-bottom: 16px;
@@ -276,6 +277,11 @@ main a:hover {
     color: #2F4F3A;
 }
 
+/* Numbered steps (How to Join): the same list look, but with numbers instead of squares */
+ol.guild-list {
+    list-style-type: decimal;
+}
+
 /* Quest badge images: float to the left edge of each card */
 .quest-icon {
     float: left;
@@ -362,16 +368,61 @@ main a:hover {
     margin-top: 20px;
 }
 
-/* Quick link under the Join button in the header */
-.hero-link {
-    display: block;
-    margin-top: 14px;
+/* HERO BANNER (every page): your own picture behind the header.
+   #top.hero is more specific than #top, so this picture replaces the plain texture.
+   The linear-gradient is a dark see-through layer laid over the picture so the text stays readable.
+   There is no extra padding, so the header is the same size on every page. */
+#top.hero {
+    background-image: linear-gradient(rgba(16, 26, 20, 0.75) 0%, rgba(16, 26, 20, 0.5) 100%), url(../images/hero-banner.webp);
+    background-size: cover; /* picture fills the whole header */
+    background-position: center 35%; /* which part of the picture to show */
+}
+
+/* On the picture, the tagline is cream instead of bronze so it stays easy to read */
+#top.hero p {
     color: #F3E9D2;
+}
+
+/* QUEST TYPE LINKS: the row of buttons at the top of the Quest Board page */
+.type-links a {
+    display: inline-block;
+    margin: 0 10px 10px 0;
+    padding: 8px 18px;
+    border: 2px solid #B07A2A;
+    background-color: #F3E9D2;
+    color: #2F4F3A;
+    font-family: Cinzel, serif;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 3px 3px 0 rgba(43, 43, 43, 0.6);
+}
+
+.type-links a:hover {
+    background-color: #2F4F3A;
+    color: #F3E9D2;
+}
+
+/* Quest type names on the home page cards are links too, but they keep the heading look */
+.card h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.card h3 a:hover {
+    color: #A63D2F;
     text-decoration: underline;
 }
 
-.hero-link:hover {
-    color: #B07A2A;
+/* Second button beside Join the Guild: a dark see-through background so it reads clearly over the picture */
+.btn-alt {
+    background-color: rgba(16, 26, 20, 0.75);
+    margin-left: 10px;
+}
+
+/* HERO TEXT BLOCK (home page): starts to the right of the 200px logo, so every line inside it
+   (title, tagline, button, link) is centered in the same space, even below the bottom of the logo */
+.hero-text {
+    margin-left: 200px;
 }
 
 /* PALICO helper on the Request a Hunt page: floats right, speech bubble under the badge */
@@ -438,5 +489,16 @@ main a:hover {
 
     #top h1 {
         font-size: 32px;
+    }
+
+    /* the logo sits above the text on phones, so the text block no longer needs room beside it */
+    .hero-text {
+        margin-left: 0;
+    }
+
+    /* on phones the two buttons stack, so the second one sits below the first */
+    .btn-alt {
+        margin-left: 0;
+        margin-top: 10px;
     }
 }
