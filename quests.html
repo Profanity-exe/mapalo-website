@@ -33,11 +33,15 @@
         <!-- id="QuestBoard" reuses the quest board styles from the home page -->
         <section id="QuestBoard">
             <h2>Quest Board</h2>
-            <p>Quests are grouped by type. Within each type they run from 1 star (easiest) to 5 stars (hardest).</p>
+            <p>Quests are grouped by type. Within each type they run from 1 star (easiest) to 5 stars (hardest). Pick a type to show only those quests.</p>
 
-            <!-- Each link jumps to the section with the matching id further down this page -->
+            <!-- Each link jumps to the section with the matching id. js/quests.js (at the bottom of this page) turns them into filters: data-type says which quests to show -->
             <div class="type-links">
-                <a href="#hunt">Hunt (3)</a> <a href="#capture">Capture (3)</a> <a href="#gather">Gather (3)</a> <a href="#investigate">Investigate (2)</a>
+                <a href="#QuestBoard" data-type="all" class="active">All (11)</a>
+                <a href="#hunt" data-type="hunt">Hunt (3)</a>
+                <a href="#capture" data-type="capture">Capture (3)</a>
+                <a href="#gather" data-type="gather">Gather (3)</a>
+                <a href="#investigate" data-type="investigate">Investigate (2)</a>
             </div>
         </section>
 
@@ -145,13 +149,19 @@
                 </li>
             </ol>
 
-            <a class="btn quest-more" href="hunter.html#Register">Join the Guild to accept quests</a>
         </section>
+
+        <!-- Outside the type sections, so it stays visible when the quests are filtered -->
+        <div class="quest-cta">
+            <a class="btn" href="hunter.html#Register">Join the Guild to accept quests</a>
+        </div>
     </main>
 
     <!-- FOOTER: contact details -->
     <footer>
         <p>Contact details: <a href="mailto:mapalorussel@gmail.com">mapalorussel@gmail.com</a>, 09915900908 | &copy;2026 Profanity-exe</p>
     </footer>
+    <!-- External JavaScript: the code lives in its own file, js/quests.js. It goes at the bottom so the page is already loaded when it runs -->
+    <script src="js/quests.js"></script>
 </body>
 </html>

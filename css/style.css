@@ -397,9 +397,14 @@ ol.guild-list {
     box-shadow: 3px 3px 0 rgba(43, 43, 43, 0.6);
 }
 
-.type-links a:hover {
+.type-links a:hover,
+.type-links a.active { /* .active = the filter that is currently chosen (set by js/quests.js) */
     background-color: #2F4F3A;
     color: #F3E9D2;
+}
+
+.quest-cta {
+    margin: 26px 0;
 }
 
 /* Quest type names on the home page cards are links too, but they keep the heading look */
