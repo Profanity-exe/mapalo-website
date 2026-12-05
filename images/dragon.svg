@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Dragon hazard icon</title>
+<circle cx="64" cy="64" r="60" fill="#2B2B2B" stroke="#6B2D5C" stroke-width="8"/>
+<polygon points="64,22 76,52 106,64 76,76 64,106 52,76 22,64 52,52" fill="#F3E9D2"/><circle cx="64" cy="64" r="9" fill="#A63D2F"/>
+</svg>

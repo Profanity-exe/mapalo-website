@@ -507,3 +507,46 @@ ol.guild-list {
         margin-top: 10px;
     }
 }
+
+/* ===== NEW PAGES: Safety & Reports, Ranks & Training, Partners ===== */
+nav a { margin: 4px 2px; }
+
+/* Cards without a badge image use the full width */
+.card.plain h3,
+.card.plain p { margin-left: 0; }
+
+/* Danger and rank colors on the left edge of a card */
+.card.level-low { border-left: 10px solid #2F4F3A; }
+.card.level-moderate { border-left: 10px solid #B07A2A; }
+.card.level-extreme { border-left: 10px solid #A63D2F; }
+
+/* Grid for hazard tiles and field reports */
+.tile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+.tile-grid.wide { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.tile-grid .card { margin: 0; }
+
+.hazard {
+    text-align: center;
+    padding: 16px 10px;
+    border: 2px solid #B07A2A;
+    background: #F3E9D2 url(../images/grain.svg);
+}
+.hazard h3 { margin: 8px 0; }
+.hazard p { border: 0; padding: 0; margin: 0; }
+
+/* Tables scroll sideways on small screens */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background-color: #F3E9D2; }
+caption { font-family: Cinzel, serif; font-weight: bold; color: #2F4F3A; text-align: left; margin-bottom: 8px; }
+th, td { border: 2px solid #B07A2A; padding: 8px 12px; text-align: left; }
+th { background-color: #2F4F3A; color: #F3E9D2; }
+
+/* PHONES: the longer menu stays on one line and can be swiped */
+@media (max-width: 600px) {
+    nav { white-space: nowrap; overflow-x: auto; padding: 10px; }
+}

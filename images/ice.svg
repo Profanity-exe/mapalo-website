@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Ice hazard icon</title>
+<circle cx="64" cy="64" r="60" fill="#2B2B2B" stroke="#6FA8B8" stroke-width="8"/>
+<path d="M64 26V102M31 45L97 83M31 83L97 45" stroke="#F3E9D2" stroke-width="8" stroke-linecap="round"/>
+</svg>
